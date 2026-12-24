@@ -56,3 +56,7 @@ Choose the tag set to declare in the website or desktop app (the choice is remem
 | `authoring` | Article Authoring | Lightweight; journal metadata optional. |
 
 Right now only the DOCTYPE changes; the body is the same for all three. Archiving and Publishing require `<journal-meta>` (and more), which we do not generate yet, so only Authoring is expected to validate until the metadata form and validation features exist.
+
+## License
+
+This project is released under the MIT License. See [LICENSE](LICENSE).
